@@ -121,6 +121,14 @@
 <br/>
 
 <!-- ===================== SNAKE ===================== -->
+## 🧊 3D Contribution Graph
+
+<div align="center">
+
+<img src="./profile-3d-contrib/profile-green-animate.svg" alt="3D contribution calendar" width="100%" />
+
+</div>
+
 ## 🐍 Contribution Snake
 
 <div align="center">
