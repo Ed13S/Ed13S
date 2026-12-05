@@ -148,3 +148,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:a855f7,50:6366f1,100:0ea5e9&section=footer" alt="footer" width="100%" />
 
 </div>
+
+---
+
+<sub>Unless a repository says otherwise, my projects are all rights reserved: use them through the links above, but please do not copy, modify or host them. Suggestions are welcome as issues on each repository.</sub>
