@@ -72,7 +72,7 @@
 |:-:|---|---|
 | 📝 | **[Ed13S main website](https://ed13s.github.io/)** | Official site |
 | 🔐 | **[Applied Caesar Cryptography](https://message-encryptor-yvo6.onrender.com/)** | ⭐ *Main project* |
-| ⚙️ | **[MakeSpec](https://ed13s.github.io/MakeSpec/)** | Project design tool making electromechanical projects more accessible to beginners. WireFrame circuit design integration coming soon! |
+| ⚙️ | **[MakeSpec](https://ed13s.github.io/MakeSpec/)** | Project design tool making electromechanical projects more accessible to beginners. WireFrame circuit design integration has landed! |
 | 🔌 | **[WireFrame](https://ed13s.github.io/WireFrame/)** | EDA tool addressing personal gripes with KiCad, featuring new AI capabilities and KiCad import/export support. Also my first experiment with custom `.wire` file extensions and Mac apps. |
 | 🧮 | **[CAS-OS](https://ed13s.github.io/cas-os/)** | Ti-𝓃spire CXII-inspired calculator and `.tns` file creator, designed to eliminate the need for paid software. |
 | 🧩 | **[Parts Generator](https://ed13s.github.io/Parts-Generator/)** | Part generator for Fritzing and KiCad. |
