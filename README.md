@@ -36,7 +36,12 @@
 </td>
 <td width="40%" align="center" valign="middle">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ed13S&layout=compact&hide_border=true&bg_color=0d1117&title_color=818cf8&text_color=c9d1d9&langs_count=6" alt="Top languages" />
+**Main languages**<br/><br/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
+<img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
 
 </td>
 </tr>
@@ -48,12 +53,6 @@
 ## ⭐ Featured Project
 
 <div align="center">
-
-<a href="https://github.com/Ed13S/Message-Encryptor">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ed13S&repo=Message-Encryptor&theme=tokyonight&hide_border=true&show_owner=true" alt="Message-Encryptor repo card" />
-</a>
-
-<br/>
 
 <a href="https://message-encryptor-yvo6.onrender.com/"><img src="https://img.shields.io/badge/Live%20demo-OTP%20Station-22c55e?style=for-the-badge&logo=render&logoColor=white&labelColor=312e81" alt="Live demo" /></a>
 <a href="https://github.com/Ed13S/Message-Encryptor"><img src="https://img.shields.io/badge/Source-GitHub-6366f1?style=for-the-badge&logo=github&logoColor=white&labelColor=312e81" alt="Source" /></a>
@@ -84,14 +83,13 @@
 <!-- ===================== REPOS ===================== -->
 ## 📦 More From My GitHub
 
-<div align="center">
+| Project | What it is |
+|---|---|
+| [CAS-OS](https://github.com/Ed13S/cas-os) | TI-Nspire-style calculator in the browser |
+| [WB](https://github.com/Ed13S/WB) | Interactive revision guide |
+| [Exam Timer](https://github.com/Ed13S/Exam-Timer) | Reading and writing time countdown |
+| [Enclosure Generator](https://github.com/Ed13S/Enclosure-Generator) | AI-made 3D-printable cases |
 
-<a href="https://github.com/Ed13S/cas-os"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ed13S&repo=cas-os&theme=tokyonight&hide_border=true" alt="cas-os" /></a>
-<a href="https://github.com/Ed13S/WB"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ed13S&repo=WB&theme=tokyonight&hide_border=true" alt="WB" /></a>
-<a href="https://github.com/Ed13S/Exam-Timer"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ed13S&repo=Exam-Timer&theme=tokyonight&hide_border=true" alt="Exam-Timer" /></a>
-<a href="https://github.com/Ed13S/Enclosure-Generator"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ed13S&repo=Enclosure-Generator&theme=tokyonight&hide_border=true" alt="Enclosure-Generator" /></a>
-
-</div>
 
 <br/>
 
@@ -103,18 +101,6 @@
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=html,css,js,python,c,cpp,arduino,replit,github,vscode,apple,blender,swift,latex,lua,npm,qt,svg,sqlite,wordpress&perline=10" alt="Languages and Tools" />
 </a>
-
-</div>
-
-<br/>
-
-<!-- ===================== STATS ===================== -->
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Ed13S&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&hide_rank=true" alt="GitHub stats" />
-<img height="170" src="https://streak-stats.demolab.com/?user=Ed13S&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 </div>
 
@@ -133,7 +119,7 @@
 
 <div align="center">
 
-![Snake animation](https://github.com/Ed13S/Ed13S/blob/output/github-contribution-grid-snake.svg)
+![Snake animation](https://raw.githubusercontent.com/Ed13S/Ed13S/output/github-contribution-grid-snake.svg)
 
 </div>
 
