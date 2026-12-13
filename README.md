@@ -76,6 +76,7 @@
 | 🧮 | **[CAS-OS](https://ed13s.github.io/cas-os/)** | Ti-𝓃spire CXII-inspired calculator and `.tns` file creator, designed to eliminate the need for paid software. |
 | 🧩 | **[Parts Generator](https://ed13s.github.io/Parts-Generator/)** | Part generator for Fritzing and KiCad. |
 | 🤖 | **[Enclosure Generator](https://ed13s.github.io/Enclosure-Generator/)** | AI-powered enclosure generator, integrated with MakeSpec project uploads. |
+| 📓 | **[ONYX](https://ed13s.github.io/ONYX/)** | Study vault in your browser: block-based notes, visual equations, mind maps, flashcards and an AI tutor. |
 
 
 <br/>
