@@ -72,12 +72,24 @@
 | 📝 | **[Ed13S main website](https://ed13s.github.io/)** | Official site |
 | 🔐 | **[Applied Caesar Cryptography](https://message-encryptor-yvo6.onrender.com/)** | ⭐ *Main project* |
 | ⚙️ | **[MakeSpec](https://ed13s.github.io/MakeSpec/)** | Project design tool making electromechanical projects more accessible to beginners. WireFrame circuit design integration has landed! |
-| 🔌 | **[WireFrame](https://ed13s.github.io/WireFrame/)** | EDA tool addressing personal gripes with KiCad, featuring new AI capabilities and KiCad import/export support. Also my first experiment with custom `.wire` file extensions and Mac apps. |
+| 🔌 | **[WireFrame](https://ed13s.github.io/WireFrame/)** | EDA tool addressing personal gripes with KiCad, featuring new AI capabilities and KiCad import/export support. Now with 3D and PCB views. Also my first experiment with custom `.wire` file extensions and Mac apps. |
 | 🧮 | **[CAS-OS](https://ed13s.github.io/cas-os/)** | Ti-𝓃spire CXII-inspired calculator and `.tns` file creator, designed to eliminate the need for paid software. |
+| 🔎 | **[Part Finder](https://ed13s.github.io/Part-Finder/)** | Find and price the parts for your build, with MakeSpec import. |
 | 🧩 | **[Parts Generator](https://ed13s.github.io/Parts-Generator/)** | Part generator for Fritzing and KiCad. |
 | 🤖 | **[Enclosure Generator](https://ed13s.github.io/Enclosure-Generator/)** | AI-powered enclosure generator, integrated with MakeSpec project uploads. |
 | 📓 | **[ONYX](https://ed13s.github.io/ONYX/)** | Study vault in your browser: block-based notes, visual equations, mind maps, flashcards and an AI tutor. |
 
+
+<br/>
+
+## ⬇️ Downloads
+
+| App | Download |
+|---|---|
+| ONYX | [Mac (Apple chip)](https://github.com/Ed13S/ONYX/releases/latest/download/ONYX-2.0.0-mac-arm64.dmg) · [Mac (Intel)](https://github.com/Ed13S/ONYX/releases/latest/download/ONYX-2.0.0-mac-x64.dmg) · [Windows](https://github.com/Ed13S/ONYX/releases/latest/download/ONYX-2.0.0-win-x64.exe) |
+| WireFrame | [Mac](https://github.com/Ed13S/WireFrame/releases/latest/download/WireFrame.dmg) |
+| MakeSpec | [Mac](https://github.com/Ed13S/MakeSpec/releases/latest/download/MakeSpec.dmg) |
+| CAS OS | [Mac](https://github.com/Ed13S/cas-os/releases/latest/download/CAS.OS-1.0.0-universal.dmg) |
 
 <br/>
 
